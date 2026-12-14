@@ -1,0 +1,67 @@
+{
+  "name": "n8n-nodes-mitchi",
+  "version": "0.1.1",
+  "description": "Use Mitchi channels, drafts, scheduling and delivery status in n8n.",
+  "license": "MIT",
+  "homepage": "https://github.com/mitchiapp/n8n-nodes-mitchi#readme",
+  "keywords": [
+    "n8n-community-node-package",
+    "mitchi",
+    "social-media",
+    "scheduling"
+  ],
+  "author": {
+    "name": "Mitchi",
+    "email": "hello@mitchi.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mitchiapp/n8n-nodes-mitchi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mitchiapp/n8n-nodes-mitchi/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "test": "npm run build && node --test test/*.test.cjs",
+    "prepack": "npm run build"
+  },
+  "files": [
+    "dist",
+    "examples/mitchi-draft-via-mcp.json"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/MitchiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Mitchi/Mitchi.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.5.5",
+    "@types/node": "22.20.8",
+    "eslint": "9.39.5",
+    "n8n-workflow": "3.5.3",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "peerDependenciesMeta": {
+    "n8n-workflow": {
+      "optional": true
+    }
+  }
+}

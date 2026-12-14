@@ -1,0 +1,10 @@
+{
+  "node": "n8n-nodes-mitchi.mitchi",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Marketing & Content"],
+  "resources": {
+    "primaryDocumentation": [{ "url": "https://github.com/mitchiapp/n8n-nodes-mitchi#operations" }],
+    "credentialDocumentation": [{ "url": "https://github.com/mitchiapp/n8n-nodes-mitchi#connect" }]
+  }
+}

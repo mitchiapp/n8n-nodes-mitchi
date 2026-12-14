@@ -1,0 +1,11 @@
+/node_modules/
+/dist/
+/coverage/
+/.n8n/
+/.verify/
+*.tgz
+*.log
+.env
+.env.*
+.npmrc
+.DS_Store
