@@ -18,7 +18,7 @@ function fixture({ publish = true } = {}) {
   const call = (op, input) => callRest(async (request) => {
     calls.push({ op, request });
     assert.equal(request.disableFollowRedirect, true);
-    assert.ok(request.url.startsWith('https://publisher.mitchi.app/v1/'));
+    assert.ok(request.url.startsWith('https://api.mitchi.app/v1/'));
     assert.equal(request.qs?.projectKey, undefined);
     assert.equal(request.body?.projectKey, undefined);
     const { qs, body } = request;
@@ -67,7 +67,7 @@ test('loads the packaged node and credential types and pairs output with its inp
   assert.equal(credential.name, mitchi.description.credentials[0].name);
   assert.equal(credential.properties[0].typeOptions.password, true);
   assert.equal(credential.test.request.method, 'GET');
-  assert.equal(credential.test.request.url, 'https://publisher.mitchi.app/v1/channels');
+  assert.equal(credential.test.request.url, 'https://api.mitchi.app/v1/channels');
   assert.equal(credential.test.request.disableFollowRedirect, true);
   assert.deepEqual(credential.authenticate.properties, {
     headers: { Authorization: '=Bearer {{$credentials.apiKey.trim()}}' },

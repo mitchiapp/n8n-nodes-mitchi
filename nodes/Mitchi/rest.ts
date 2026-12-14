@@ -1,6 +1,6 @@
 import type { IDataObject, IHttpRequestOptions } from 'n8n-workflow';
 
-export const endpoint = 'https://publisher.mitchi.app/v1';
+export const endpoint = 'https://api.mitchi.app/v1';
 export const credentialType = 'mitchiApi';
 
 export type MitchiCall = (operation: string, input?: IDataObject) => Promise<IDataObject>;

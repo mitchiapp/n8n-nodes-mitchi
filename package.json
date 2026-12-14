@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-mitchi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Use Mitchi channels, drafts, scheduling and delivery status in n8n.",
   "license": "MIT",
   "homepage": "https://github.com/mitchiapp/n8n-nodes-mitchi#readme",

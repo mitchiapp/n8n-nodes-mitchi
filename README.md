@@ -15,7 +15,7 @@ To install from source, run `npm ci --ignore-scripts` and `npm pack`. Install th
 3. Add a **Mitchi API** credential in n8n and paste the key into **Workspace REST Key**.
 4. Add a **Mitchi** node and select **Channel** or **Post**.
 
-The credential sends the key as a bearer header to `https://publisher.mitchi.app/v1`. Store it in the n8n credential and share workflow exports without credentials. See the [Mitchi REST API reference](https://publisher.mitchi.app/v1/docs).
+The credential sends the key as a bearer header to `https://api.mitchi.app/v1`. Store it in the n8n credential and share workflow exports without credentials. See the [Mitchi REST API reference](https://api.mitchi.app/v1/docs).
 
 ## Operations
 
